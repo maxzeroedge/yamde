@@ -14,7 +14,10 @@
     "isbot": "^5.1.31",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router": "7.12.0"
+    "react-markdown": "^10.1.0",
+    "react-router": "7.12.0",
+    "rehype-mermaid": "^3.0.0",
+    "remark-refer-plantuml": "^0.0.8"
   },
   "devDependencies": {
     "@react-router/dev": "7.12.0",
